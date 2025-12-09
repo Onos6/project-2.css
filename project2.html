@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delicioso Restaurant</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .hero {
+      background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') center/cover no-repeat;
+      height: 80vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+    }
+    .hero h1 { font-size: 4rem; font-weight: bold; }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Delicioso</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div id="nav" class="collapse navbar-collapse justify-content-end">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div>
+    <h1>Eat Fresh. Eat Delicious.</h1>
+    <button class="btn btn-danger btn-lg mt-3">Order Now</button>
+  </div>
+</section>
+
+<!-- MENU SECTION -->
+<section class="container py-5">
+  <h2 class="text-center mb-4">Our Menu</h2>
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1600891963939-a4534c7f4a0c" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Pasta Alfredo</h5>
+          <p>A creamy and delicious pasta dish.</p>
+          <p class="fw-bold">$12.99</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Grilled Chicken</h5>
+          <p>Perfectly seasoned, juicy grilled chicken.</p>
+          <p class="fw-bold">$15.99</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1605475128023-43bcaca19c71" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Veggie Salad</h5>
+          <p>Fresh, green, and packed with nutrition.</p>
+          <p class="fw-bold">$9.99</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT US SECTION -->
+<section class="container py-5">
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9" class="img-fluid rounded">
+    </div>
+    <div class="col-md-6">
+      <h2>About Us</h2>
+      <p>Welcome to Delicioso, where we serve freshly prepared dishes using the finest ingredients.
+         Our chefs are passionate about creating meals that delight your taste buds.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="container py-5">
+  <h2 class="text-center mb-4">Contact Us</h2>
+  <form class="mx-auto" style="max-width: 600px;">
+    <div class="mb-3">
+      <label class="form-label">Name</label>
+      <input type="text" class="form-control">
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control">
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Message</label>
+      <textarea class="form-control" rows="4"></textarea>
+    </div>
+    <button class="btn btn-dark">Send</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-light text-center py-3">
+  © 2025 Delicioso — Follow us on
+  <i class="bi bi-facebook"></i> <i class="bi bi-instagram"></i> <i class="bi bi-twitter"></i>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
